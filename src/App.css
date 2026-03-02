@@ -1,0 +1,15 @@
+#head{
+color: chocolate;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-size: 20px;
+}
+
+#para{
+  color: aqua;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 15px;
+}
+
+#foot{
+  color: blueviolet;
+}
